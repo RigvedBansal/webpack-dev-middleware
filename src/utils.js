@@ -358,6 +358,7 @@ function parseTokenList(str) {
   // gather tokens
   for (let i = 0, len = str.length; i < len; i++) {
     switch (str.charCodeAt(i)) {
+      case 0x09 /* tab */:
       case 0x20 /*   */:
         if (start === end) {
           end = i + 1;
